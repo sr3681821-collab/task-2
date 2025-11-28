@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Full Web Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2 class="logo">My Website</h2>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#contact-section">Contact</a></li>
+            <li><a href="#todo-section">To-Do List</a></li>
+        </ul>
+    </nav>
+
+    <!-- Layout using Grid -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Sidebar</h3>
+            <p>This is a sample sidebar.</p>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Contact Form -->
+            <section id="contact-section">
+                <h2>Contact Form</h2>
+
+                <form id="contactForm">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+                    <button type="submit">Send</button>
+                </form>
+            </section>
+
+            <!-- To-Do List -->
+            <section id="todo-section">
+                <h2>To-Do List</h2>
+                <input type="text" id="taskInput" placeholder="Enter a task">
+                <button id="addBtn">Add Task</button>
+
+                <ul id="taskList"></ul>
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
